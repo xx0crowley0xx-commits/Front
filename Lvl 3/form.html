@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Форма поиска для долбоёбов</title>
+</head>
+<body>
+<form action="https://yandex.ru/search/">
+    <input type="text" name="text">
+    <input type="submit" value="Готов стать долбоёбом?">
+</form>
+<hr>
+<form>
+    <label for="loginField">Кто ты воин?</label>
+    <input id="loginField" type="text" name="login">
+    <label for="emailField">Скинь письку</label>
+    <input id="emailField" type="text" name="email">
+    <input type="submit" value="Кидать письку сюда">
+</form>
+<hr>
+<form method="post" action="/login/">
+    <table>
+        <tr>
+            <td><label for="loginField">Кто ты воин?</label></td>
+            <td><input id="loginField" type="text" name="login"></td>
+        </tr>
+        <tr>
+            <td><label for="passwordField">Пароль к порнухе</label></td>
+            <td><input id="passwordField" type="password" name="password"</td>
+        </tr>
+        <tr>
+        <td colspan="2" style="text-align: center;">
+            <input type="submit" value="Подтверди размер">
+        </td>
+        </tr>
+    </table>
+</form>
+<hr>
+<form method="post" action="/im/">
+    <label for="nameField">Долбоёб?</label><br>
+    <input type="text" id="nameField" size="30" name="name">
+    <br>
+    <label for="messageField">Не, ну ты внатуре</label><br>
+    <textarea name="message" id="messageField" cols="50" rows="10">
+Расскажи мне про Пепе...
+    </textarea>
+    <br>
+    <input type="submit" value="Жду твой рассказ">
+</form>
+<hr>
+<form action="/order">
+    <label>
+        10
+        <input type="checkbox" name="breakfast">
+    </label>
+    <br>
+    <label>
+        20
+        <input type="checkbox" name="lunch">
+    </label>
+    <br>
+    <label>
+        30
+        <input type="checkbox" name="dinner">
+    </label>
+</form>
+<hr>
+<form action="/order">
+    Выберите какой Пепе Фа:
+    <br>
+    <label>
+        <input type="radio" name="color" value="red">
+        Чёрный
+    </label>
+    <br>
+    <label>
+        <input type="radio" name="color" value="blue">
+        Супчик
+    </label>
+    <br>
+    <label>
+        <input type="radio" name="color" value="green">
+        Тиранозавр Рекс
+    </label>
+</form>
+<hr>
+<form action="/upload" method="post" enctype="multipart/form-data">
+    <label for="fileField">Выберите Пепе что бы мы тоже увидели его:</label>
+    <input type="file" name="uploadingFile" id="fileField">
+</form>
+<hr>
+</body>
+</html>
