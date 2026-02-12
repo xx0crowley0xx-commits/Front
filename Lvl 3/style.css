@@ -1,0 +1,87 @@
+h1{
+    color: rgb(3, 129, 255);
+    font-size: 38pt;
+}
+li{
+    color: rgb(255, 0, 43);
+    font-size: 16pt;
+}
+ul li{
+    color: green;
+    font-style: normal;
+}
+ol li{
+    color: purple;
+}
+.khekhe{
+    font-style:italic;
+}
+#one{
+    font-size: small;
+}
+table{
+    margin: auto;
+    text-align: center;
+    font-size: 14px;
+
+    width: 100px;
+    height: 50px;
+}
+table#d{
+    width: 550px;
+    height: 50px;
+}
+table#a{
+    width: 300px;
+    height: 50px;
+}
+table#a, td.a{
+    border: 2px solid green;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#b, td.b{
+    border: 2px solid red;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#c, td.c{
+    border: 2px solid purple;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#d, td.d{
+    border: 4px solid palevioletred;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#d, td.e{
+    border: 4px solid brown;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#d, td.f{
+    border: 4px solid blue;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#d, td.g{
+    border: 4px solid orange;
+    border-collapse: collapse;
+    padding: 10px;
+}
+table#h, td.h{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+
+    width: 180px;
+}
+table#h td.px30{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+
+    width: 60px;
+}
+
